@@ -12,7 +12,7 @@
     "summary": "Una base de compliance que se limpiaba y estandarizaba a mano.",
     "problem": "La base de compliance se limpiaba y estandarizaba a mano antes de cada actualización de indicadores.",
     "did": ["Automaticé en Python la estandarización y normalización de la base."],
-    "changed": "Los datos quedaron trazables y auditables, y los indicadores están disponibles más rápido."
+    "changed": "Los datos quedaron trazables y auditables, los indicadores están disponibles más rápido y el trabajo fue reconocido con el premio PwC Te Reconoce."
   },
   "en": {
     "title": "Automated standardization of a compliance database",
@@ -20,6 +20,6 @@
     "summary": "A compliance database that was cleaned and standardized by hand.",
     "problem": "The compliance database was cleaned and standardized by hand before every indicator update.",
     "did": ["I automated the database's standardization and normalization in Python."],
-    "changed": "The data became traceable and auditable, and the indicators are available faster."
+    "changed": "The data became traceable and auditable, the indicators are available faster, and the work was recognized with the PwC Te Reconoce award."
   }
 }

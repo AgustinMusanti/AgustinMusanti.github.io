@@ -7,12 +7,6 @@ export async function getProfile(lang: Language) {
   return entry.data;
 }
 
-export async function getHowIWork(lang: Language) {
-  const entry = await getEntry(lang === 'en' ? 'howIWorkEn' : 'howIWork', 'main');
-  if (!entry) throw new Error('Missing how-i-work content');
-  return entry.data;
-}
-
 const byOrder = <T extends { data: { order: number } }>(items: T[]) =>
   items.sort((a, b) => a.data.order - b.data.order);
 

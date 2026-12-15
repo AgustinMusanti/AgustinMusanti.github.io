@@ -1,0 +1,28 @@
+{
+  "kind": "personal",
+  "tags": ["data-science"],
+  "stack": ["Next.js", "TypeScript", "Tailwind CSS", "IOL MCP", "OAuth 2.1 + PKCE", "Claude Haiku", "Vercel"],
+  "links": {
+    "repo": "https://github.com/seba-campo/tmas3-iol",
+    "demo": "https://tmas3-iol.vercel.app"
+  },
+  "featured": false,
+  "order": 2,
+  "draft": false,
+  "es": {
+    "title": "HackaIOL: simulador de renta fija",
+    "badge": "Hackatón · equipo de 3",
+    "sector": "Finanzas · IA",
+    "question": "Tengo pesos parados: ¿me conviene una LECAP, una caución o un FCI?",
+    "result": "Simulador que compara en tiempo real la renta fija disponible en IOL y rankea las opciones con un motor de scoring (0 a 100) según monto, plazo y perfil de riesgo. Primero calcula el motor y después la IA explica el resultado. Lo construimos en 8 horas en la HackaIOL (IOL Inversiones + IEEE Computer Society ITBA, dic 2026, +25 equipos).",
+    "summary": "Proyecto de hackatón en equipo de 3: recomendación de renta fija con datos en tiempo real de IOL."
+  },
+  "en": {
+    "title": "HackaIOL: fixed-income simulator",
+    "badge": "Hackathon · team of 3",
+    "sector": "Finance · AI",
+    "question": "I have idle pesos: should I go for an Argentine Treasury bill (LECAP), a stock-exchange repo (caución), or a mutual fund (FCI)?",
+    "result": "A simulator that compares the fixed-income options available on IOL in real time and ranks them with a scoring engine (0 to 100) based on amount, term, and risk profile. The engine calculates first; then AI explains the result. We built it in 8 hours at HackaIOL (IOL Inversiones + IEEE Computer Society ITBA, Dec 2026, 25+ teams).",
+    "summary": "Team-of-3 hackathon project: fixed-income recommendations with real-time IOL data."
+  }
+}

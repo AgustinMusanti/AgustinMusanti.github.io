@@ -35,6 +35,11 @@ const demoClass = href ? 'btn btn-sm' : 'btn btn-sm btn-primary';
   )}
 
   <div class="flex flex-1 flex-col">
+    {text.badge && (
+      <p class="mb-1.5 inline-flex self-start whitespace-nowrap rounded-full border border-[var(--accent-2)] px-2 py-0.5 text-xs text-[var(--accent-2)]">
+        {text.badge}
+      </p>
+    )}
     <p class="eyebrow">
       {tags.map((tag) => t.projects.tags[tag]).join(' · ')} · {text.sector}
     </p>

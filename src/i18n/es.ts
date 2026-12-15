@@ -5,7 +5,6 @@ export interface Dictionary {
   nav: {
     projects: string;
     cases: string;
-    howIWork: string;
     path: string;
     tools: string;
     contact: string;
@@ -19,6 +18,7 @@ export interface Dictionary {
   langToggle: { label: string };
   hero: {
     viewProjects: string;
+    certification: { short: string; full: string };
   };
   thinking: { label: string; steps: { title: string; question: string }[] };
   whatIDo: { title: string };
@@ -89,7 +89,6 @@ export const es: Dictionary = {
   nav: {
     projects: 'Proyectos',
     cases: 'Casos de trabajo',
-    howIWork: 'Cómo trabajo',
     path: 'Trayectoria',
     tools: 'Herramientas',
     contact: 'Contacto',
@@ -103,14 +102,22 @@ export const es: Dictionary = {
   langToggle: { label: 'Cambiar idioma' },
   hero: {
     viewProjects: 'Ver proyectos',
+    certification: { short: 'Idóneo CNV', full: 'Idoneidad ante la Comisión Nacional de Valores' },
   },
   thinking: {
     label: 'Cómo encaro un problema',
     steps: [
       { title: 'Entender el problema', question: '¿Qué decisión hay que tomar?' },
-      { title: 'Repensar el proceso', question: '¿Qué pasos sobran?' },
-      { title: 'Elegir la herramienta', question: '¿Cuál lo resuelve mejor? Si no la conozco, la aprendo.' },
-      { title: 'Informar para decidir', question: '¿Qué necesita ver quien decide?' },
+      { title: 'Repensar el proceso', question: '¿Qué pasos sobran? Muchas veces la mejora está en sacar pasos.' },
+      {
+        title: 'Elegir la herramienta y construir',
+        question:
+          'Si no la conozco, la aprendo construyendo. Uso agentes de IA para ir más rápido; las decisiones y la validación son mías.',
+      },
+      {
+        title: 'Informar para decidir',
+        question: '¿Qué necesita ver quien decide? Prefiero un número honesto a uno lindo.',
+      },
     ],
   },
   whatIDo: { title: 'Lo que hago' },

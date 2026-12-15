@@ -30,11 +30,6 @@ const experienceSchema = z.object({
   order: z.number(),
 });
 
-const howIWorkSchema = z.object({
-  paragraphs: z.array(z.string()).min(1),
-  note: z.string(),
-});
-
 const stackSchema = z.object({
   category: z.enum(['bi', 'data', 'ml', 'automation', 'ai']),
   label: z.string(),
@@ -44,6 +39,8 @@ const stackSchema = z.object({
 
 const projectText = z.object({
   title: z.string(),
+  // Short context pill on the card (e.g. a hackathon); reuses the career "promotion" style.
+  badge: z.string().optional(),
   summary: z.string(),
   sector: z.string(),
   question: z.string().optional(),
@@ -105,8 +102,6 @@ export const collections = {
   highlightsEn: fromFile('highlights/highlights.en.json', highlightSchema),
   experience: fromFile('experience/experience.json', experienceSchema),
   experienceEn: fromFile('experience/experience.en.json', experienceSchema),
-  howIWork: fromFile('how-i-work/how-i-work.json', howIWorkSchema),
-  howIWorkEn: fromFile('how-i-work/how-i-work.en.json', howIWorkSchema),
   stack: fromFile('stack/stack.json', stackSchema),
   stackEn: fromFile('stack/stack.en.json', stackSchema),
   projects: defineCollection({

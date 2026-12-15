@@ -5,6 +5,10 @@
     "period": "Ene 2026 – Actualidad",
     "summary": "Responsable de la automatización del equipo y soporte a otras áreas. Integro el equipo transversal de IA y Automatización de la firma.",
     "promotion": true,
+    "award": {
+      "title": "PwC Te Reconoce",
+      "description": "Por automatizar reportes y el envío de KPIs con acciones recomendadas a líderes de distintas industrias, y por un workflow de compliance."
+    },
     "order": 1
   },
   "semi-senior": {

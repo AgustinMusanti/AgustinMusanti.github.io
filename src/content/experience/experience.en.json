@@ -5,6 +5,10 @@
     "period": "Jan 2026 – Present",
     "summary": "Responsible for my team’s automation and for supporting other areas. Member of the firm’s cross-functional AI and Automation team.",
     "promotion": true,
+    "award": {
+      "title": "PwC Te Reconoce",
+      "description": "For automating reports and the delivery of KPIs with recommended actions to leaders across different industries, and for a compliance workflow."
+    },
     "order": 1
   },
   "semi-senior": {

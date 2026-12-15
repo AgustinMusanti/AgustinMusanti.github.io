@@ -1,0 +1,82 @@
+---
+import { useTranslations, type Language } from '../../i18n/utils';
+
+interface Props {
+  lang: Language;
+}
+
+const { lang } = Astro.props;
+const { certification } = useTranslations(lang).hero;
+---
+
+<!-- Same gold as the career award box: border and text only. Full name as tooltip and for screen readers. -->
+<span
+  class="cert-badge inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-[var(--accent)] px-2 py-0.5 text-xs font-medium leading-tight text-[var(--accent)]"
+  title={certification.full}
+>
+  <svg
+    aria-hidden="true"
+    viewBox="0 0 24 24"
+    class="h-3.5 w-3.5 shrink-0"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.75"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z" />
+    <path d="m9 12 2 2 4-4" />
+  </svg>
+  <span aria-hidden="true">{certification.short}</span>
+  <span class="sr-only">{certification.full}</span>
+</span>
+
+<style>
+  .cert-badge {
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Plays once, right after the hero column fades in: a short slide-in, then a single soft sheen. */
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.js [data-reveal]) .cert-badge {
+      opacity: 0;
+    }
+    :global(.js [data-reveal].is-visible) .cert-badge {
+      animation: cert-in 0.5s ease 0.45s both;
+    }
+    .cert-badge::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        100deg,
+        transparent 30%,
+        color-mix(in srgb, var(--accent) 28%, transparent) 50%,
+        transparent 70%
+      );
+      transform: translateX(-110%);
+      pointer-events: none;
+    }
+    :global(.js [data-reveal].is-visible) .cert-badge::after {
+      animation: cert-sheen 0.9s ease-in-out 1s 1 forwards;
+    }
+  }
+
+  @keyframes cert-in {
+    from {
+      opacity: 0;
+      transform: translateX(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes cert-sheen {
+    to {
+      transform: translateX(110%);
+    }
+  }
+</style>

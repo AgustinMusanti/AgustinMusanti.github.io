@@ -74,7 +74,7 @@ Un `visual` nuevo con datos propios se agrega como componente en `src/components
 
 ## Resto del contenido
 
-Todo el texto vive en `src/content/` (cada archivo tiene su espejo `*.en.json`): perfil y textos del hero, "Lo que hago" (`highlights`), trayectoria con los premios (`experience`), "Cómo trabajo" (`how-i-work`) y herramientas (`stack`). Los textos de interfaz, incluidos los pasos de las animaciones, están en `src/i18n/es.ts` y `src/i18n/en.ts`.
+Todo el texto vive en `src/content/` (cada archivo tiene su espejo `*.en.json`): perfil y textos del hero, "Lo que hago" (`highlights`), trayectoria con los premios (`experience`) y herramientas (`stack`). Los textos de interfaz, incluidos los pasos de las animaciones, están en `src/i18n/es.ts` y `src/i18n/en.ts`.
 
 Los datos de los gráficos están en `src/data/`, con su fuente y fecha en el campo `_source`:
 

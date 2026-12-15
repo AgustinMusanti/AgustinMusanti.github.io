@@ -5,7 +5,6 @@ export const en: Dictionary = {
   nav: {
     projects: 'Projects',
     cases: 'Work cases',
-    howIWork: 'How I work',
     path: 'Career',
     tools: 'Tools',
     contact: 'Contact',
@@ -19,14 +18,25 @@ export const en: Dictionary = {
   langToggle: { label: 'Switch language' },
   hero: {
     viewProjects: 'View projects',
+    certification: {
+      short: 'CNV Certified',
+      full: 'Securities Proficiency Certification, Argentina’s National Securities Commission (CNV)',
+    },
   },
   thinking: {
     label: 'How I approach a problem',
     steps: [
       { title: 'Understand the problem', question: 'What decision needs to be made?' },
-      { title: 'Rethink the process', question: 'Which steps don’t need to be there?' },
-      { title: 'Choose the tool', question: 'Which one solves it best? If I don’t know it, I learn it.' },
-      { title: 'Inform decisions', question: 'What does the decision-maker need to see?' },
+      { title: 'Rethink the process', question: 'Which steps aren’t needed? Often the improvement is cutting steps.' },
+      {
+        title: 'Choose the tool and build',
+        question:
+          'If I don’t know it, I learn it by building. I use AI agents to move faster; the decisions and the validation are mine.',
+      },
+      {
+        title: 'Report to decide',
+        question: 'What does the decision-maker need to see? I’d rather have an honest number than a pretty one.',
+      },
     ],
   },
   whatIDo: { title: 'What I do' },
