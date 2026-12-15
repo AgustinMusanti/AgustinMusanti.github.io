@@ -31,11 +31,11 @@ export const en: Dictionary = {
       {
         title: 'Choose the tool and build',
         question:
-          'If I don’t know it, I learn it by building. I use AI agents to move faster; the decisions and the validation are mine.',
+          'Which one solves it best? If I don’t know it, I learn it. I code with AI agents and review what they produce.',
       },
       {
         title: 'Report to decide',
-        question: 'What does the decision-maker need to see? I’d rather have an honest number than a pretty one.',
+        question: 'What does the decision-maker need to see? Before I show a number, I validate it.',
       },
     ],
   },

@@ -112,11 +112,11 @@ export const es: Dictionary = {
       {
         title: 'Elegir la herramienta y construir',
         question:
-          'Si no la conozco, la aprendo construyendo. Uso agentes de IA para ir más rápido; las decisiones y la validación son mías.',
+          '¿Cuál lo resuelve mejor? Si no la conozco, la aprendo. Programo con agentes de IA y reviso lo que hacen.',
       },
       {
         title: 'Informar para decidir',
-        question: '¿Qué necesita ver quien decide? Prefiero un número honesto a uno lindo.',
+        question: '¿Qué necesita ver quien decide? Antes de mostrar un número, lo valido.',
       },
     ],
   },
